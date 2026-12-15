@@ -22,7 +22,7 @@ describe("NakedSingle strategy", () => {
     it("should find the first naked single", () => {
         const board = parsePrettyBoardString(boardStr);
 
-        expect(getCellCandidates(3)).toMatchInlineSnapshot(`"1"`);
+        expect(getCellCandidates(board.candidates[3])).toMatchInlineSnapshot(`"1"`);
 
         const move = nakedSingle(board);
 

@@ -7,7 +7,7 @@ import { Move, SolverBoard } from "$types/Board";
 const STRATEGY_NAME = "Hidden Single";
 
 /*
-Look for cells that have the only candidate possible for a given clue in each row/column/box
+Look for cells that have the only candidate possible for a given digit in each row/column/box
 The difference with a naked single is that a naked single is a cell with ONLY ONE candidate possible.
 A hidden single is a cell with multiple candidates but one of them can ONLY go in this specific cell related to its row/column/box
 */
