@@ -4,6 +4,7 @@ import path from "path";
 export default defineConfig({
     test: {
         globals: true, // Use describe, it, expect without imports
+        setupFiles: "./tests/globalSetup.ts",
     },
     resolve: {
         alias: {
