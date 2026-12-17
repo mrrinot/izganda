@@ -1,7 +1,4 @@
-import {
-    checkCandidate,
-    removeCandidatesFromSubSet,
-} from "$src/helpers/candidatesHelpers";
+import { checkCandidate, removeCandidatesFromSubSet } from "$src/helpers/candidatesHelpers";
 import { earlySuccess } from "$src/helpers/functions";
 import { getBox, getColumn, getRow } from "$src/helpers/tileHelpers";
 import { Move, SolverBoard } from "$types/Board";
